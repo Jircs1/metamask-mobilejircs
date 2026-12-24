@@ -161,7 +161,7 @@
     "crypto-js": "4.2.0",
     "browserify-sign": "4.2.2",
     "@metamask/preferences-controller": "^4.0.0",
-    "axios": "1.6.0"
+    "axios": "1.22.0"
   },
   "dependencies": {
     "@consensys/on-ramp-sdk": "1.25.4",
@@ -233,7 +233,7 @@
     "@xmldom/xmldom": "^0.8.10",
     "appium-adb": "^9.11.4",
     "asyncstorage-down": "4.2.0",
-    "axios": "1.6.0",
+    "axios": "1.22.0",
     "base-64": "1.0.0",
     "bignumber.js": "^9.0.1",
     "buffer": "5.2.1",
